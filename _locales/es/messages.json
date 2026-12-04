@@ -1,0 +1,10 @@
+{
+  "extName": { "message": "Notas de voz a MP3 para WhatsApp Web" },
+  "extShortName": { "message": "Notas de voz a MP3" },
+  "extDescription": { "message": "Agrega \"Descargar como MP3\" a las notas de voz de WhatsApp Web. Se convierten en tu navegador: no se sube nada." },
+  "menuItem": { "message": "Descargar como MP3" },
+  "statusWorking": { "message": "Convirtiendo a MP3…" },
+  "statusDone": { "message": "MP3 guardado en tus Descargas" },
+  "statusError": { "message": "No se pudo convertir esta nota, así que se guardó el .ogg original." },
+  "statusOutdated": { "message": "Notas de voz a MP3 no pudo obtener esta nota de voz. Puede que WhatsApp haya cambiado: busca una actualización de la extensión." }
+}

@@ -1,0 +1,10 @@
+{
+  "extName": { "message": "Voice Notes to MP3 for WhatsApp Web" },
+  "extShortName": { "message": "Voice Notes to MP3" },
+  "extDescription": { "message": "Adds \"Download as MP3\" to voice notes on WhatsApp Web. Converted in your browser — nothing is uploaded." },
+  "menuItem": { "message": "Download as MP3" },
+  "statusWorking": { "message": "Converting to MP3…" },
+  "statusDone": { "message": "MP3 saved to your Downloads" },
+  "statusError": { "message": "Couldn't convert this one, so the original .ogg was saved instead." },
+  "statusOutdated": { "message": "Voice Notes to MP3 couldn't reach this voice note. WhatsApp may have changed — check for an extension update." }
+}

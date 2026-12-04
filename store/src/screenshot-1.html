@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><link rel="stylesheet" href="graphics.css">
+<style>
+  body { width: 1280px; height: 800px; position: relative; }
+  .copy { position: absolute; left: 88px; top: 190px; width: 470px; }
+  .copy h1 { font-size: 70px; }
+  .copy .rule { margin: 34px 0 28px; }
+  .copy p { font-size: 22px; line-height: 1.5; color: #cfcac2; }
+  .copy .byline { margin-top: 44px; }
+  .chat { position: absolute; left: 640px; top: 170px; width: 560px; height: 440px; }
+  .chat .bubble { position: absolute; left: 40px; top: 70px; }
+  .menu { left: 150px; top: 150px; }
+</style></head>
+<body>
+  <div class="copy">
+    <h1>Voice notes, as <span class="pink">MP3.</span></h1>
+    <div class="rule"></div>
+    <p>One click in the voice note's menu. Plays in Slack, email and any player, no more .ogg files.</p>
+    <div class="byline">by <b>Happy Punk Panda</b></div>
+  </div>
+
+  <div class="chat">
+    <div class="bubble">
+      <span class="play"></span>
+      <span class="wave" id="w"></span>
+      <span class="time">0:11</span>
+    </div>
+    <div class="menu">
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 5 5v6"/></svg>Reply</div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>Download</div>
+      <div class="ours"><svg viewBox="0 0 24 24" fill="none" stroke="#ED0677" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>Download as MP3</div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4l5 5-5 5"/><path d="M20 9H9a5 5 0 0 0-5 5v6"/></svg>Forward</div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.8-4.4 4.3 1 6.1L12 17l-5.4 2.8 1-6.1-4.4-4.3 6.1-.8z"/></svg>Star</div>
+    </div>
+  </div>
+<script>
+  const h = [10,18,26,14,30,22,12,28,34,20,16,26,10,22,30,18,12,24,16,10,20,14,8,18,26,12];
+  document.getElementById('w').innerHTML = h.map(x => `<i style="height:${x}px"></i>`).join('');
+</script>
+</body>
+</html>

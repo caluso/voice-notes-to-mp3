@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Chrome icons sit inside a 128 box with ~8px breathing room -->
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="#0b0b0a"/>
+  <!-- the voice note: a waveform in HPP pink -->
+  <g fill="#ED0677">
+    <rect x="28" y="46" width="10" height="28" rx="5"/>
+    <rect x="44" y="34" width="10" height="52" rx="5"/>
+    <rect x="60" y="24" width="10" height="72" rx="5"/>
+    <rect x="76" y="38" width="10" height="44" rx="5"/>
+  </g>
+  <!-- the download: a white arrow landing in a tray -->
+  <g fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M101 50v30"/>
+    <path d="M92 72l9 9 9-9"/>
+    <path d="M88 98h26"/>
+  </g>
+</svg>

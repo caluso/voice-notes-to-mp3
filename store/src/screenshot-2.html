@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><link rel="stylesheet" href="graphics.css">
+<style>
+  body { width: 1280px; height: 800px; position: relative; }
+  .copy { position: absolute; left: 88px; top: 200px; width: 520px; }
+  .copy h1 { font-size: 64px; }
+  .copy .rule { margin: 34px 0 28px; }
+  .copy ul { list-style: none; padding: 0; font-size: 21px; line-height: 1.5; color: #cfcac2; }
+  .copy li { padding-left: 30px; position: relative; margin-bottom: 12px; }
+  .copy li::before { content: ''; position: absolute; left: 0; top: 11px; width: 14px; height: 6px; border-radius: 3px; background: #ED0677; }
+  .file { position: absolute; left: 700px; top: 250px; width: 470px; display: flex; align-items: center; gap: 22px;
+          background: #17181a; border-radius: 22px; padding: 30px 32px; box-shadow: 0 30px 80px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.06); }
+  .file .ic { width: 72px; height: 72px; border-radius: 18px; background: #ED0677; display: grid; place-items: center;
+              font: 700 19px Inter, sans-serif; color: #fff; letter-spacing: .04em; flex: none; }
+  .file .name { font-size: 19px; font-weight: 600; }
+  .file .meta { font-size: 15px; color: #8d8981; margin-top: 6px; }
+  .toast { left: 760px; top: 450px; }
+</style></head>
+<body>
+  <div class="copy">
+    <h1>Converted in your <span class="pink">browser.</span></h1>
+    <div class="rule"></div>
+    <ul>
+      <li>Nothing is uploaded, ever</li>
+      <li>No account, no permissions to approve</li>
+      <li>If a note can't be converted, you still get the original</li>
+    </ul>
+  </div>
+
+  <div class="file">
+    <div class="ic">MP3</div>
+    <div>
+      <div class="name">Voice note 2026-12-02.mp3</div>
+      <div class="meta">88 KB · 0:11 · plays anywhere</div>
+    </div>
+  </div>
+  <div class="toast">MP3 saved to your Downloads</div>
+</body>
+</html>

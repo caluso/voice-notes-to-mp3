@@ -52,4 +52,4 @@ Paste these into the Developer Dashboard. Spanish versions are below the English
 - **Remote code:** No. All code, including the MP3 encoder (lamejs), is bundled.
 - **Data usage:** tick nothing. The extension collects no user data.
 - **Certifications:** tick all three (no selling, no unrelated use, no creditworthiness use).
-- **Privacy policy URL:** the GitHub Pages address of `docs/privacy.html`.
+- **Privacy policy URL:** https://caluso.github.io/voice-notes-to-mp3/privacy.html (GitHub Pages, served from `docs/` on `main`)
